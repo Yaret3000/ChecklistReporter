@@ -1,0 +1,20 @@
+checklist:
+  - label: Apagar equipo, estabilizador y extensión
+    type: checkbox
+
+  - label: Ordenar y limpiar mueble
+    type: checkbox
+
+  - label: Desconectar y cerrar TV's
+    type: checkbox
+
+  - label: Revisar y entregar el bolso
+    type: checkbox  
+
+  - label: Responsable
+    type: textfield
+    placeholder: Ingresa tu nombre...
+
+  - label: Notas addicionales
+    type: textarea
+    placeholder: Ingresa cualquier nota adicional...
